@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  background: radial-gradient(at left top, #833471 20%, black);
+}
+
+.sidebar {
+  height: 100vh;
+  width: 200px;
+  background: linear-gradient(black, purple);
+  position: absolute;
+  transition: 0.5s ease-in-out;
+  transform: translatex(-200px);
+}
+
+i, h1 {
+  display: flex;
+  justify-content: center;
+}
+
+h1 {
+  color: white;
+  font-weight: 800;
+  pointer-events: none;
+  margin-top: 20px;
+}
+
+ul li {
+  list-style-type: none;
+}
+
+ul li a {
+  font-weight: 500;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 5px;
+  text-transform: capitalize;
+  transition: 0.2s ease-out;
+  font-size: 20px;
+  margin-left: 5px;
+  display: inline-block;
+}
+
+i {
+  color: white;
+  width: 35px;
+  font-size: 25px;
+  margin-left: 10px;
+  margin-top: 30px;
+}
+
+input {
+  display: none;
+  visibility: hidden;
+  appearance: none;
+}
+
+.toggle-bar {
+  position: absolute;
+  background-color: white;
+  width: 35px;
+  height: 35px;
+  z-index: 1;
+  left: 10px;
+  top: 30px;
+  border-radius: 2px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgb(205, 23, 32);
+}
+
+.common {
+  width: 30px;
+  height: 3px;
+  background-color: red;
+  position: absolute;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.toggle-bar .first-line {
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.toggle-bar .middle-line {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.toggle-bar .last-line {
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+input:checked ~ .toggle-bar .first-line {
+  top: 15px;
+  left: -1px;
+  width: 40px;
+  transform: rotate(45deg);
+}
+
+input:checked ~ .toggle-bar .last-line {
+  top: 15px;
+  left: -1px;
+  width: 40px;
+  transform: rotate(-45deg);
+}
+
+input:checked ~ .toggle-bar .middle-line {
+  opacity: 0;
+  transform: translate(20px);
+}
+
+input:checked ~ .sidebar {
+  transform: translatex(0);
+  box-shadow: 0 0 15px black;
+}
+
+ul li:hover a {
+  color: red;
+  transition: 0.5s ease-in;
+}
+
+img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  top: 100px;
+  transform: translate(-50%);
+}
+
+h2, p {
+  color: white;
+  position: absolute;
+  left: 50%;
+  top: 400px;
+  transform: translate(-50%);
+}
+
+p {
+  position: absolute;
+  top: 450px;
+}
+
+/*# sourceMappingURL=style.css.map */
